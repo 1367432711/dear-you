@@ -25,7 +25,7 @@ A customizable Christmas card and WebGL particle tree, made to keep and share.
 
 这是一个纯静态网站，部署后使用电脑或手机浏览器访问你的网站地址即可，无需账号、后端或数据库。
 
-**直接部署**：[下载网页部署包](https://github.com/SteinaGate/dear-you/raw/refs/heads/main/downloads/DearYou-website.zip)，解压后将里面的 index.html、tree.html 和许可文件上传到静态网站空间。index.html 是完整编辑器入口，tree.html 是独立圣诞树编辑器；可以放在网站根目录或子目录中。
+**直接部署**：[下载历史网页部署包](https://github.com/SteinaGate/dear-you/raw/refs/heads/main/downloads/DearYou-website.zip)，解压后将里面的 index.html、tree.html 和许可文件上传到静态网站空间。index.html 是完整编辑器入口，tree.html 是独立圣诞树编辑器；可以放在网站根目录或子目录中。此压缩包保留发布时的许可文件。需要按当前仓库许可构建的部署包，请使用下方源码构建步骤。
 
 **从源码构建**：下载或克隆源码，在项目目录中运行以下命令。构建需要 Node.js 22 或更高版本，首次安装依赖需要联网。
 
@@ -85,4 +85,8 @@ npm run check:web
 
 ## 许可
 
-许可条款与相关声明见 [LICENSE](LICENSE) 和 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。
+- **本项目原创部分仅限非商业使用。** 出售源码或部署包、付费访问、收费定制、以广告变现的部署，须先获得书面授权。第三方组件和素材继续遵循各自的许可。
+- **复制、修改或再分发时须保留版权声明、许可文件和适用的第三方声明。** 公开部署、发布 Fork 或重新提供下载时，须在可见位置注明 **Dear You · 冬日来信 — SteinaGate**，并附上[原仓库链接](https://github.com/SteinaGate/dear-you)。有修改请注明。网站可以把署名放在可访问的「关于」或「版权」页面。
+- **如果录屏或发帖介绍这个项目，欢迎顺手注明出处。** 可以直接写「项目来源：Dear You · 冬日来信（SteinaGate）」并附原仓库链接。
+
+完整条款见 [LICENSE](LICENSE)，第三方声明见 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。此前按 MIT 取得的原创部分副本仍适用当时的许可。
